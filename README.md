@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hey there! I’m Biruk, a Computer Science student at Addis Ababa University. I’m passionate about software development and love diving into math. Always curious and ready to tackle new challenges!
+👋 Hey there! I’m Biruk
 
 
 ## 🌐 Socials:
